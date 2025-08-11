@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zürich Taxi – Ihr Taxi in der Stadt</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --yellow: #FFD500;
+      --black: #111;
+      --gray: #f8f8f8;
+      --max-width: 1100px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Open Sans', sans-serif; line-height: 1.6; color: var(--black); background: white; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: var(--yellow); }
+    .brand { display: flex; align-items: center; gap: 0.6rem; }
+    .logo { background: var(--black); color: white; font-weight: bold; padding: 0.5rem 0.8rem; border-radius: 8px; font-family: 'Poppins', sans-serif; }
+    .sitename { font-family: 'Poppins', sans-serif; font-size: 1.2rem; font-weight: 700; }
+    nav a { margin-left: 1rem; text-decoration: none; font-weight: 600; color: var(--black); }
+    nav a.cta { background: var(--black); color: white; padding: 0.4rem 0.8rem; border-radius: 4px; }
+    section { padding: 2rem; max-width: var(--max-width); margin: auto; }
+    #hero { text-align: center; background: var(--gray); padding: 3rem 2rem; }
+    #hero h1 { font-family: 'Poppins', sans-serif; font-size: 2rem; margin-bottom: 1rem; }
+    h2 { font-family: 'Poppins', sans-serif; font-size: 1.5rem; margin-bottom: 1rem; }
+    form { display: grid; gap: 1rem; }
+    input, textarea, button { padding: 0.6rem; font: inherit; border: 1px solid #ccc; border-radius: 4px; }
+    button { background: var(--yellow); color: var(--black); font-weight: bold; cursor: pointer; border: none; }
+    footer { text-align: center; padding: 1rem; background: var(--black); color: white; margin-top: 2rem; }
+    a { color: var(--black); }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">ZT</div>
+    <div>
+      <div class="sitename">Zürich Taxi</div>
+      <div class="tagline">Schnell. Sicher. Fair.</div>
+    </div>
+  </div>
+  <nav>
+    <a href="#leistungen">Leistungen</a>
+    <a href="#preise">Preise</a>
+    <a href="#kontakt">Kontakt</a>
+    <a href="#book" class="cta">Jetzt Buchen</a>
+  </nav>
+</header>
+
+<section id="hero">
+  <h1>Ihr zuverlässiges Taxi in Zürich</h1>
+  <p>24/7 verfügbar – fairer Preis, freundlicher Service.</p>
+</section>
+
+<section id="leistungen">
+  <h2>Unsere Leistungen</h2>
+  <ul>
+    <li>Stadtfahrten & Flughafentransfers</li>
+    <li>Langstreckenfahrten in der Schweiz und ins Ausland</li>
+    <li>Kurier- und Botendienste</li>
+  </ul>
+</section>
+
+<section id="preise">
+  <h2>Preisübersicht</h2>
+  <p>Ab CHF 6.– Grundgebühr und CHF 3.– pro Kilometer.</p>
+</section>
+
+<section id="book">
+  <h2>Jetzt Fahrt buchen</h2>
+  <form action="https://formspree.io/f/xovlraab" method="POST">
+    <input type="text" name="name" placeholder="Ihr Name" required>
+    <input type="tel" name="telefon" placeholder="Telefonnummer" required>
+    <input type="email" name="email" placeholder="E-Mail" required>
+    <input type="text" name="start" placeholder="Startadresse" required>
+    <input type="text" name="ziel" placeholder="Zieladresse" required>
+    <input type="datetime-local" name="datum" required>
+    <textarea name="bemerkung" placeholder="Bemerkung" rows="4"></textarea>
+    <button type="submit">Buchung senden</button>
+  </form>
+</section>
+
+<section id="kontakt">
+  <h2>Kontakt & Standort</h2>
+  <p><strong>Ihr Name:</strong> Mussie Yohannes</p>
+  <p><strong>Adresse:</strong> Bahnhofstrasse 1, 8001 Zürich, Schweiz</p>
+  <p>📞 <a href="tel:+417922929295">+41 79 229 29 295</a> • <a href="mailto:info@zuerichtaxi.ch">info@zuerichtaxi.ch</a></p>
+  <div>
+    <a href="https://wa.me/417922929295">WhatsApp</a>
+    <a href="tel:+417922929295">Anrufen</a>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Zürich Taxi — Alle Rechte vorbehalten
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
